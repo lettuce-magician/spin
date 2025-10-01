@@ -4,6 +4,12 @@ description = "threaded terminal spinners for lune"
 authors = ["lettuce-magician"]
 repository = "https://github.com/lettuce-magician/spin"
 license = "MIT"
+includes = [
+  "pesde.toml",
+  "README.md",
+  "LICENSE",
+  "src/**/*.luau",
+]
 
 [target]
 environment = "lune"
