@@ -41,7 +41,7 @@ local stdio = require('@lune/stdio')
 local spin = require('@pkg/spin')
 
 stdio.write("loading... ")
-spin.await(spin.animations.slash, function()
+spin.await(spin.animations.line, function()
     task.wait(1.5)
 end)
 stdio.write("done!\n")
