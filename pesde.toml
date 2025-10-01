@@ -1,0 +1,13 @@
+name = "letiul/spin"
+version = "0.1.0"
+description = "threaded terminal spinners for lune"
+authors = ["lettuce-magician"]
+repository = "https://github.com/lettuce-magician/spin"
+license = "MIT"
+
+[target]
+environment = "lune"
+lib = "src/init.luau"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
